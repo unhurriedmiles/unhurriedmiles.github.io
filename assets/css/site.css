@@ -50,6 +50,9 @@ main { min-height: 70vh; }
 .book-card .book-status { align-self: flex-start; margin-top: auto; padding: .35rem .75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--accent); background: #f0f3ef; font-family: Arial, sans-serif; font-size: .78rem; font-weight: bold; text-transform: uppercase; letter-spacing: .08em; }
 .text-link { font-weight: bold; text-decoration: none; }
 .sitting { border-top: 1px solid var(--line); }
+.sitting-card { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 4vw, 2.5rem); max-width: 900px; margin: 0 auto; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.sitting-photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center; border-radius: 10px; }
+.sitting-card-content h2 { margin: .4rem 0 1rem; }
 .contact-form-wrap { max-width: 800px; margin: 0 auto; }
 .contact-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: clamp(1rem, 4vw, 2rem); background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 26px rgba(37,53,55,.06); }
 .form-field { display: flex; flex-direction: column; gap: .35rem; }
@@ -75,6 +78,8 @@ blockquote { margin: 1.5rem 0; padding: 1rem 1.3rem; border-left: 3px solid var(
   nav { gap: .7rem 1rem; }
   .content-section { padding-top: 3rem; padding-bottom: 3rem; }
   .book-grid { grid-template-columns: 1fr; }
+  .sitting-card { grid-template-columns: 1fr; }
+  .sitting-photo { max-height: 480px; }
   .contact-form { grid-template-columns: 1fr; }
   .form-field-wide, .form-actions, .privacy-note { grid-column: 1; }
 }
